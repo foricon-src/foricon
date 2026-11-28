@@ -231,7 +231,7 @@ ul.btn-list > li, f-option {
     margin: var(--space-3) 0;
 }
 ul.list-layout, ol {
-    padding-left: var(--space-4);
+    padding-left: var(--space-5);
 }
 ul {
     list-style: none;
@@ -1501,10 +1501,11 @@ span {
     &.small-code, &.key {
         padding: 2px var(--space-1);
         border-radius: var(--xs-bdr-rad);
-        font-size: var(--mns-ft-sz);
+        white-space: nowrap;
     }
     &.small-code {
         font-family: var(--mns-ft);
+        font-size: var(--mns-ft-sz);
         color: var(--title-color);
         background-color: var(--dk-gray);
     }
@@ -1518,6 +1519,7 @@ span {
     }
     &.key {
         border: 1px solid var(--text-color);
+        font-family: var(--s-ft-sz);
     }
 }
 
@@ -1790,7 +1792,7 @@ f-code {
 }
 
 div.message {
-    padding: var(--space-3) var(--space-6) var(--space-3) var(--space-8);
+    padding: var(--space-3) var(--space-6) var(--space-3) var(--space-9);
     position: relative;
     border-radius: var(--s-bdr-rad);
     
@@ -1807,7 +1809,7 @@ div.message {
 div.message:before {
     font-family: 'Foricon Beta';
     position: absolute;
-    left: var(--space-6);
+    left: calc(var(--space-9) / 2);
     line-height: var(--df-ln-hgt);
     translate: -50%;
 }
