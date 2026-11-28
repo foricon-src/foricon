@@ -1809,7 +1809,7 @@ div.message {
 div.message:before {
     font-family: 'Foricon Beta';
     position: absolute;
-    left: calc(var(--space-9) / 2);
+    left: var(--space-4);
     line-height: var(--df-ln-hgt);
     translate: -50%;
 }
