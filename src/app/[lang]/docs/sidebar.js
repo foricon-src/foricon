@@ -46,7 +46,7 @@ export default function Sidebar() {
                 },
                 {
                     name: 'Using Icon Names',
-                    path: '/adding-icons/icon-names',
+                    path: '/adding-icons/icon-name',
                 },
                 {
                     name: 'Using CSS Pseudo-elements',

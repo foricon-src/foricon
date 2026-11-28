@@ -18,22 +18,22 @@ export default function PageClient() {
         <p>Browse our <Link href='/search'>icon collection</Link> and pick the ones that fit your design. Once you&apos;ve found your favorites, simply use the <span className='small-code'>&lt;f-icon&gt;</span> tag to add them to your project.</p>
         <Code preview={
             <>
-                <f-icon icon='book' size='larger'></f-icon>
-                <f-icon icon='book' i-s='outline' size='larger'></f-icon>
-                <f-icon icon='book' i-s='duotone/solid' size='larger'></f-icon>
-                <f-icon icon='book' i-s='duotone/outline' size='larger'></f-icon>
+                <f-icon icon='house' size='larger'></f-icon>
+                <f-icon icon='house' i-s='outline' size='larger'></f-icon>
+                <f-icon icon='house' i-s='duotone/solid' size='larger'></f-icon>
+                <f-icon icon='house' i-s='duotone/outline' size='larger'></f-icon>
             </>
         }>{`<!--Regular Solid-->
-<f-icon icon='book'></f-icon>
+<f-icon icon='house'></f-icon>
 
 <!--Regular Outline-->
-<f-icon icon='book' i-s='outline'></f-icon>
+<f-icon icon='house' i-s='outline'></f-icon>
 
 <!--Duotone Solid-->
-<f-icon icon='book' i-s='duotone/solid'></f-icon>
+<f-icon icon='house' i-s='duotone/solid'></f-icon>
 
 <!--Duotone Outline-->
-<f-icon icon='book' i-s='duotone/outline'></f-icon>`}</Code>
+<f-icon icon='house' i-s='duotone/outline'></f-icon>`}</Code>
         <h3>3. Make Them Your Own</h3>
         <p>Your icons are in place. Now comes the fun part! Fine-tune their appearance, add a little motion, or combine different styles to make them feel right at home in your design.</p>
         <ul className={cssStyle.items}>
