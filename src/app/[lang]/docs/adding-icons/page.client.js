@@ -17,9 +17,9 @@ export default function PageClient() {
         <h3>Families and Styles</h3>
         <p>Foricon comes with multiple icon families, each bringing its own personality and visual character to your project.</p>
         <div className='message info'>
-            Regular is the default icon family, so you don't need to specify it every time. For example, you can simply use <span className='small-code'>i-s='outline'</span> instead of writing the full <span className='small-code'>i-s='regular/outline'</span>.
+            Regular is the default icon family, so you don&apos;t need to specify it every time. For example, you can simply use <span className='small-code'>i-s=&apos;outline&apos;</span> instead of writing the full <span className='small-code'>i-s=&apos;regular/outline&apos;</span>.
             <br/>
-            The same goes for Regular Solid: you can leave out the attribute altogether, or explicitly set <span className='small-code'>i-s='solid'</span> or <span className='small-code'>i-s='regular/solid'</span>. Whichever feels more convenient!
+            The same goes for Regular Solid: you can leave out the attribute altogether, or explicitly set <span className='small-code'>i-s=&apos;solid&apos;</span> or <span className='small-code'>i-s=&apos;regular/solid&apos;</span>. Whichever feels more convenient!
         </div>
         <Code>{`<!--Regular Solid-->
 <f-icon icon='house'></f-icon>
@@ -39,13 +39,13 @@ export default function PageClient() {
         <p>Looking for a different way to work with Foricon? No problem! Depending on your project or use case, you can also add icons using:</p>
         <ul className='list-layout'>
             <li>
-                <Link href='/adding-icons/icon-name'>Use an icon's name</Link>
+                <Link href='/adding-icons/icon-name'>Use an icon&apos;s name</Link>
             </li>
             <li>
-                <Link href='/adding-icons/unicodes'>Use an icon's unicode value</Link>
+                <Link href='/adding-icons/unicodes'>Use an icon&apos;s unicode value</Link>
             </li>
             <li>
-                <Link href='/adding-icons/glyphs'>Use an icon's glyph</Link>
+                <Link href='/adding-icons/glyphs'>Use an icon&apos;s glyph</Link>
             </li>
         </ul>
     </>
