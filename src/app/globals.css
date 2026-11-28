@@ -1711,12 +1711,6 @@ preview-code {
         &:has(+ div.message) {
             margin-bottom: var(--space-2);
         }
-        > :first-child {
-            margin-top: 0;
-        }
-        > :last-child {
-            margin-bottom: 0;
-        }
     }
 }
 
@@ -1799,6 +1793,16 @@ div.message {
     padding: var(--space-3) var(--space-6) var(--space-3) var(--space-8);
     position: relative;
     border-radius: var(--s-bdr-rad);
+    
+    > :first-child {
+        margin-top: 0;
+    }
+    > :last-child {
+        margin-bottom: 0;
+    }
+    > p {
+        color: inherit;
+    }
 }
 div.message:before {
     font-family: 'Foricon Beta';
