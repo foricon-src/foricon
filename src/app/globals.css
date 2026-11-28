@@ -1711,6 +1711,12 @@ preview-code {
         &:has(+ div.message) {
             margin-bottom: var(--space-2);
         }
+        > :first-child {
+            margin-top: 0;
+        }
+        > :last-child {
+            margin-bottom: 0;
+        }
     }
 }
 
