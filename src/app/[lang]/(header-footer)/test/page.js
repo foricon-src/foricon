@@ -1,4 +1,6 @@
-import GetIconsByUnicode from "Com/get-icons-using-same-unicodes"
+'use client';
+
+import GetIconsByUnicode from "Com/get-icons-using-same-unicodes";
 
 export default function Page() {
     return <>
