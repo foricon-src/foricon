@@ -28,10 +28,6 @@ export default function Sidebar() {
                     path: '/web',
                 },
                 {
-                    name: 'Configurating Package',
-                    path: '/web/config',
-                },
-                {
                     name: 'Host Yourself',
                     path: '/web/host',
                 },
@@ -43,10 +39,6 @@ export default function Sidebar() {
                 {
                     name: 'Basics',
                     path: '/adding-icons',
-                },
-                {
-                    name: 'Using Icon Names',
-                    path: '/adding-icons/icon-name',
                 },
                 {
                     name: 'Using CSS Pseudo-elements',

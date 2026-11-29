@@ -35,9 +35,6 @@ export default function PageClient() {
         <p>Looking for a different way to work with Foricon? No problem! Depending on your project or use case, you can also add icons using:</p>
         <ul className='list-layout'>
             <li>
-                <Link href='/adding-icons/icon-name'>Use an icon&apos;s name</Link>
-            </li>
-            <li>
                 <Link href='/adding-icons/unicodes'>Use an icon&apos;s unicode value</Link>
             </li>
             <li>
