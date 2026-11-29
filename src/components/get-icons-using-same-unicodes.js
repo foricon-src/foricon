@@ -3,7 +3,7 @@
 import { get, ref } from "firebase/database";
 import { db } from "./firebase";
 
-globalThis.getIconsByUnicode = async () => {
+export default async function GetIconsByUnicode () {
     const snapshot = await get(ref(db, "iconsB2"));
     
     if (!snapshot.exists()) return {};
