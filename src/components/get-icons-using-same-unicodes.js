@@ -37,7 +37,7 @@ export default async function GetIconsByUnicode () {
         }
     }
     
-    return bject.fromEntries(
+    return Object.fromEntries(
         Object.entries(result).filter(([unicode, icons]) => icons.length >= 2)
     );
 }
