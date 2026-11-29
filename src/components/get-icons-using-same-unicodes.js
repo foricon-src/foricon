@@ -38,6 +38,12 @@ export default async function GetIconsByUnicode () {
     }
     
     return Object.fromEntries(
-        Object.entries(result).filter(([unicode, icons]) => icons.length >= 2)
+        Object.entries(result).filter(([unicode, occurrences]) => {
+            const uniqueIcons = new Set(
+                occurrences.map((item) => item.split(".")[0])
+            );
+        
+            return uniqueIcons.size >= 2;
+        })
     );
 }
