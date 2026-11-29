@@ -6,7 +6,7 @@ import Link from 'next/link';
 export default function PageClient() {
     return <>
         <h1>Adding Icons Using Unicodes</h1>
-        <p>You can also render icons directly with their unicode values. Wrap them within <span className='small-code'>&#x</span> and <span className='small-code'>;</span>. If you're not using <span className='small-code'>&lt;f-icon&gt;</span>, remember to apply <span className='small-code'>font-family: 'Foricon Beta'</span>.</p>
+        <p>You can also render icons directly with their unicode values. Wrap them within <span className='small-code'>&#x</span> and <span className='small-code'>;</span>. If you&apos;re not using <span className='small-code'>&lt;f-icon&gt;</span>, remember to apply <span className='small-code'>font-family: &apos;Foricon Beta&apos;</span>.</p>
         <Code preview={
             <>
                 <f-icon>&#xe13d; &#xe199; &#xe232;</f-icon>
