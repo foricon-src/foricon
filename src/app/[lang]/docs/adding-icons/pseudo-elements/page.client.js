@@ -4,7 +4,7 @@ import Code from 'Com/f-code';
 
 export default function PageClient() {
     return <>
-        <p>If editing HTML isn't an option, or you just prefer working directly in CSS, you can use pseudo-elements to insert the icons.</p>
+        <p>If editing HTML isn&apos;t an option, or you just prefer working directly in CSS, you can use pseudo-elements to insert the icons.</p>
         <h3>Define Common CSS for All Icons</h3>
         <p>Start by creating a shared rule that ensures all icons display correctly. This sets up the right font and makes sure rendering is smooth and crisp.</p>
         <Code codeLang='CSS'>{`.icon::before {
