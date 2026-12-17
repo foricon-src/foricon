@@ -8,9 +8,9 @@ export default function PageClient() {
     return <>
         <h1>Add Icons with CSS Pseudo-elements</h1>
         <p>Want to add icons without touching your HTML? CSS pseudo-elements make it easy. With ::before and ::after, you can insert icons directly through your stylesheets, keeping your markup clean while giving you plenty of room to customize their appearance.</p>
-        <p>In this guide, we'll walk through how to add individual icons, create reusable icon classes, and layer two icons together to achieve a duotone effect.</p>
+        <p>In this guide, we will walk through how to add individual icons, create reusable icon classes, and layer two icons together to achieve a duotone effect.</p>
         <h3>Set Up Your Icon Styles</h3>
-        <p>Before adding individual icons, let's establish a shared foundation.</p>
+        <p>Before adding individual icons, let&apos;s establish a shared foundation.</p>
         <p>The .icon::before selector targets the ::before pseudo-element of any element with the icon class. By assigning the Foricon Beta font family, we tell the browser to render our custom icon glyphs instead of regular text.</p>
         <Code codeLang='CSS'>{`.icon::before {
 @ind/* Set the icon font */
