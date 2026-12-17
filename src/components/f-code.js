@@ -41,6 +41,7 @@ export default function Code({ children, codeLang = 'HTML', preview, className, 
                         let indicator = '<div class="indicator"></div>';
                         
                         if (!line || /^\s*$/.test(line)) {
+                            console.log(line, lastDepth, lineNum)
                             let chunks = [ '', ...Array.from({ length: lastDepth }, () => indentation) ];
                             return `${lineNum}<span class='line'>${chunks.join(indicator)}</span>`;
                         }

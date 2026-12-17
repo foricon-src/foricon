@@ -1,18 +1,24 @@
 'use client';
 
 import Code from 'Com/f-code';
+import Img from 'Com/img';
+import image from 'Pub/unicodes.png';
 
 export default function PageClient() {
     return <>
-        <p>If editing HTML isn&apos;t an option, or you just prefer working directly in CSS, you can use pseudo-elements to insert the icons.</p>
-        <h3>Define Common CSS for All Icons</h3>
-        <p>Start by creating a shared rule that ensures all icons display correctly. This sets up the right font and makes sure rendering is smooth and crisp.</p>
+        <h1>Add Icons with CSS Pseudo-elements</h1>
+        <p>Want to add icons without touching your HTML? CSS pseudo-elements make it easy. With ::before and ::after, you can insert icons directly through your stylesheets, keeping your markup clean while giving you plenty of room to customize their appearance.</p>
+        <p>In this guide, we'll walk through how to add individual icons, create reusable icon classes, and layer two icons together to achieve a duotone effect.</p>
+        <h3>Set Up Your Icon Styles</h3>
+        <p>Before adding individual icons, let's establish a shared foundation.</p>
+        <p>The .icon::before selector targets the ::before pseudo-element of any element with the icon class. By assigning the Foricon Beta font family, we tell the browser to render our custom icon glyphs instead of regular text.</p>
         <Code codeLang='CSS'>{`.icon::before {
-@ind/* Use the Foricon font family */
+@ind/* Set the icon font */
 @indfont-family: 'Foricon Beta';
 }`}</Code>
         <h3>Reference Individual Icons</h3>
         <p>Each icon has a unique unicode value. You can find these values in the icon details panel.</p>
+        <Img src={image}/>
         <p>Once you have them, set the content property in CSS.</p>
         <Code codeLang='CSS'>{`.icon::before {
 @indcontent: '\\e212';
@@ -29,17 +35,18 @@ export default function PageClient() {
         <Code>{`<span class='icon globe'></span> Globe icon`}</Code>
         <h3>Adding Duotone Icons</h3>
         <p>Duotone icons require two layers, so we use both <span className='small-code'>::before</span> and <span className='small-code'>::after</span> to stack them neatly.</p>
-        <p>First, set position: relative on the base element:</p>
+        <p>First, set <span className='small-code'>position: relative</span> on the base element:</p>
         <Code codeLang='CSS'>{`.icon {
 @indposition: relative;
 }`}</Code>
-        <p>Then extend your rules so both ::before and ::after share the same base styling:</p>
+        <p>Then extend your rules so both <span className='small-code'>::before</span> and <span className='small-code'>::after</span> share the same base styling, don&apos;t forget to add <span className='small-code'>position: absolute</span> for <span className='small-code'>::after</span></p>
         <Code codeLang='CSS'>{`.icon::before, .icon::after {
 @indfont-family: 'Foricon Beta';
 }`}</Code>
         <p>Finally, assign unicode values and colors to each layer:</p>
         <Code codeLang='CSS'>{`.icon::before {
 @indcontent: '\\e80f'; /* First layer (brush) */
+@indposition: absolute;
 @indcolor: blue;
 }
             
