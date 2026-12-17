@@ -7,7 +7,7 @@ import { UserContext } from './user';
 import Join from './join';
 
 /**
- * A codebox with syntax highlighting and indent level indicators.
+ * A codebox with syntax highlighting and indent level indicators. `@ind` for automatic indentation.
  *
  * @param {Object} props
  * @param {'HTML' | 'CSS' | 'JavaScript'} [props.codeLang] - Language of the code

@@ -150,6 +150,7 @@ export default function Loading() {
                 @keyframes bounce {
                     0% {
                         scale: 1.6 .4;
+                        translate: 0;
                         animation-timing-function: cubic-bezier(.5, 0, 1, .75);
                     }
                     20% {
