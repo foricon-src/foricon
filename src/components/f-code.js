@@ -40,6 +40,7 @@ export default function Code({ children, codeLang = 'HTML', preview, className, 
                         let lineNum = `<span class='line-num'>${i + 1}</span>`;
                         let indicator = '<div class="indicator"></div>';
                         
+                        console.log(line, /^\s*$/.test(line))
                         if (!line || /^\s*$/.test(line)) {
                             console.log(line, lastDepth, lineNum)
                             let chunks = [ '', ...Array.from({ length: lastDepth }, () => indentation) ];
