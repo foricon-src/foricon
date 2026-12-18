@@ -900,6 +900,10 @@ label {
     }
 }
 
+img.image {
+    max-width: 100%;
+    border-radius: var(--bdr-rad);
+}
 div.img {
     background: no-repeat center/cover;
     

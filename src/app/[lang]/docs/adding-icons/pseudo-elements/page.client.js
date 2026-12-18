@@ -19,7 +19,7 @@ export default function PageClient() {
 }`}</Code>
         <h3>Reference Individual Icons</h3>
         <p>Each icon has a unique unicode value. You can find these values in the icon details panel.</p>
-        <Img src={image}/>
+        <Img src={image} className='image'/>
         <p>Once you have them, set the content property in CSS.</p>
         <Code codeLang='CSS'>{`.icon::before {
 @indcontent: '\\e212';

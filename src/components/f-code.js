@@ -83,7 +83,7 @@ export default function Code({ children, codeLang = 'HTML', preview, className, 
     }
 
     return <>
-        {preview && codeLang == 'HTML' && <f-code-preview translate='no'>{preview}</f-code-preview>}
+        {preview && <f-code-preview translate='no'>{preview}</f-code-preview>}
         <f-code translate='no' className={Join(' ', expanded && 'active', className)} {...rest}>
             <div>
                 <span>{codeLang}</span>
