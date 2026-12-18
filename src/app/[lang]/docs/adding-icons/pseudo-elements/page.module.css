@@ -1,0 +1,19 @@
+.example_1 > span:before {
+    content: '\e212';
+    font-family: 'Foricon Beta';
+}
+.example_2 > span {
+    position: relative;
+
+    &:before {
+        .icon::before {
+            content: '\e80f';
+            position: absolute;
+            color: blue;
+        }
+        .icon::after {
+            content: '\e810';
+            color: red;
+        }
+    }
+}

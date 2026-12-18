@@ -3,6 +3,7 @@
 import Code from 'Com/f-code';
 import Img from 'Com/img';
 import image from 'Pub/unicodes.png';
+import cssStyle from './page.module.css';
 
 export default function PageClient() {
     return <>
@@ -23,16 +24,28 @@ export default function PageClient() {
         <Code codeLang='CSS'>{`.icon::before {
 @indcontent: '\\e212';
 @indfont-family: 'Foricon Beta';
-@ind/* Example: Unicode for "globe" */
+@ind/* Example: Unicode for 'globe' */
 }`}</Code>
         <p>Then apply it in HTML:</p>
-        <Code>{`<span class='icon'></span> Globe icon`}</Code>
+        <Code
+            preview={
+                <div className={cssStyle.example_1}>
+                    <span></span> Globe icon
+                </div>
+            }
+        >{`<span class='icon'></span> Globe icon`}</Code>
         <p>Or create a dedicated class for each icon:</p>
         <Code codeLang='CSS'>{`.globe::before {
 @indcontent: '\\e212';
 }`}</Code>
         <p>Combine it with the icon class for best results:</p>
-        <Code>{`<span class='icon globe'></span> Globe icon`}</Code>
+        <Code
+            preview={
+                <div className={cssStyle.example_1}>
+                    <span></span> Globe icon
+                </div>
+            }
+        >{`<span class='icon globe'></span> Globe icon`}</Code>
         <h3>Adding Duotone Icons</h3>
         <p>Duotone icons require two layers, so we use both <span className='small-code'>::before</span> and <span className='small-code'>::after</span> to stack them neatly.</p>
         <p>First, set <span className='small-code'>position: relative</span> on the base element:</p>
@@ -44,7 +57,14 @@ export default function PageClient() {
 @indfont-family: 'Foricon Beta';
 }`}</Code>
         <p>Finally, assign unicode values and colors to each layer:</p>
-        <Code codeLang='CSS'>{`.icon::before {
+        <Code
+            codeLang='CSS'
+            preview={
+                <div className={cssStyle.example_2}>
+                    <span></span> Brush icon
+                </div>
+            }
+        >{`.icon::before {
 @indcontent: '\\e80f'; /* First layer (brush) */
 @indposition: absolute;
 @indcolor: blue;
