@@ -48,9 +48,12 @@ export default function PageClient() {
         >{`<span class='icon globe'></span> Globe icon`}</Code>
         <h3>Adding Duotone Icons</h3>
         <p>Duotone icons require two layers, so we use both <span className='small-code'>::before</span> and <span className='small-code'>::after</span> to stack them neatly.</p>
-        <p>First, set <span className='small-code'>position: relative</span> on the base element:</p>
+        <p>First, set up the base element:</p>
         <Code codeLang='CSS'>{`.icon {
 @indposition: relative;
+@inddisplay: inline-flex;
+@indalign-items: center;
+@indjustify-content: center;
 }`}</Code>
         <p>Then extend your rules so both <span className='small-code'>::before</span> and <span className='small-code'>::after</span> share the same base styling, don&apos;t forget to add <span className='small-code'>position: absolute</span> for <span className='small-code'>::after</span></p>
         <Code codeLang='CSS'>{`.icon::before, .icon::after {
@@ -65,13 +68,13 @@ export default function PageClient() {
                 </div>
             }
         >{`.icon::before {
-@indcontent: '\\e80f'; /* First layer (brush) */
-@indposition: absolute;
+@indcontent: '\\e80f'; /* Primary layer (brush) */
 @indcolor: blue;
 }
             
 .icon::after {
-@indcontent: '\\e810'; /* Second layer (brush) */
+@indcontent: '\\e810'; /* Secondary layer (brush) */
+@indposition: absolute;
 @indcolor: red;
 }`}</Code>
     </>

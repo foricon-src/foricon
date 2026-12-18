@@ -4,14 +4,20 @@
 }
 .example_2 > span {
     position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
 
+    &:before, &:after {
+        font-family: 'Foricon Beta';
+    }
     &:before {
         content: '\e80f';
-        position: absolute;
         color: blue;
     }
     &:after {
         content: '\e810';
+        position: absolute;
         color: red;
     }
 }
