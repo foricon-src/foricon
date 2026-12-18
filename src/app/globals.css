@@ -903,6 +903,8 @@ label {
 img.image {
     max-width: 100%;
     border-radius: var(--bdr-rad);
+    display: block;
+    margin: var(--space-6) 0;
 }
 div.img {
     background: no-repeat center/cover;
