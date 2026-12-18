@@ -40,7 +40,7 @@ export default function Code({ children, codeLang = 'HTML', preview, className, 
                         let lineNum = `<span class='line-num'>${i + 1}</span>`;
                         let indicator = '<div class="indicator"></div>';
                         
-                        let content = line.match(/^<span\b[^>]*>([^\r\n]*)<\/span>$/)[1];
+                        let content = line.match(/^<span\b[^>]*>([^\r\n]*)<\/span>$/)?.[1] || '';
                         if (/^\s*$/.test(content)) {
                             let chunks = [ '', ...Array.from({ length: lastDepth }, () => indentation) ];
                             return `${lineNum}<span class='line'>${chunks.join(indicator)}</span>`;
