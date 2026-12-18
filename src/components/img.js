@@ -6,7 +6,7 @@ export default function Img({ src, alt, onLoad, ...rest }) {
         alt={alt}
         onLoad={e => {
             remvAttrs(e.currentTarget, [ 'height', 'width' ]);
-            onLoad();
+            onLoad?.(e);
         }}
         {...rest}
     />

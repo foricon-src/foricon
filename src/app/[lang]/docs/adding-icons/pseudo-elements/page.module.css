@@ -6,14 +6,12 @@
     position: relative;
 
     &:before {
-        .icon::before {
-            content: '\e80f';
-            position: absolute;
-            color: blue;
-        }
-        .icon::after {
-            content: '\e810';
-            color: red;
-        }
+        content: '\e80f';
+        position: absolute;
+        color: blue;
+    }
+    &:after {
+        content: '\e810';
+        color: red;
     }
 }
