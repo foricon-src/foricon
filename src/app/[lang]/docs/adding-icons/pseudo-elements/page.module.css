@@ -12,11 +12,11 @@
         font-family: 'Foricon Beta';
     }
     &:before {
-        content: '\e80f';
+        content: '\e085';
         color: blue;
     }
     &:after {
-        content: '\e810';
+        content: '\e086';
         position: absolute;
         color: red;
     }
