@@ -1025,7 +1025,7 @@ export default function PageClient() {
                     }[lang]
                 }</span>
                 <div>{
-                    selectedIcon?.glyphs.map(
+                    selectedIcon?.glyphs.split('').map(
                         i => <div key={i} onClick={() => {
                             navigator.clipboard.writeText(i);
                             notify('success', copiedToClipboard);
