@@ -1026,7 +1026,7 @@ export default function PageClient() {
                 }</span>
                 <div>{
                     selectedIcon?.glyphs.map(
-                        i => <div onClick={() => {
+                        i => <div key={i} onClick={() => {
                             navigator.clipboard.writeText(i);
                             notify('success', copiedToClipboard);
                         }}>{i}</div>
@@ -1052,7 +1052,7 @@ export default function PageClient() {
                 }</span>
                 <div>{
                     selectedIcon?.unicodes.map(
-                        i => <div onClick={() => {
+                        i => <div key={i} onClick={() => {
                             navigator.clipboard.writeText(i);
                             notify('success', copiedToClipboard);
                         }}>{i}</div>

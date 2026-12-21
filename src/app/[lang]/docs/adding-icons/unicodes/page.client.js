@@ -1,6 +1,7 @@
 'use client';
 
 import Code from 'Com/f-code';
+import Img from 'Com/img';
 import image from 'Pub/unicodes.png';
 
 export default function PageClient() {
