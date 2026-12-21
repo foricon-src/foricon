@@ -1,7 +1,7 @@
 'use client';
 
 import Code from 'Com/f-code';
-import Link from 'next/link';
+import image from 'Pub/unicodes.png';
 
 export default function PageClient() {
     return <>
@@ -13,8 +13,9 @@ export default function PageClient() {
                 <span style={{ fontFamily: 'Foricon Beta' }}>&#xe13d; &#xe199; &#xe232;</span>
             </>
         }>{`<f-icon>&#xe13d; &#xe199; &#xe232;</f-icon>
-<span style="font-family: 'Foricon Beta'">&#xe13d; &#xe199; &#xe232;</span>`}</Code>
+<span style='font-family: "Foricon Beta"'>&#xe13d; &#xe199; &#xe232;</span>`}</Code>
         <h3>Where to Find Unicodes?</h3>
         <p>Browse for any icon in the library - its unicode will appear in the right-hand panel, ready for copy-paste use.</p>
+        <Img src={image} className='image'/>
     </>
 }

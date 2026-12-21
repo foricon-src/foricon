@@ -18,7 +18,7 @@ export default function PageClient() {
 }`}</Code>
         <p>This simple rule tells the browser to render the pseudo-element using the <b>Foricon Beta</b> icon font.</p>
         <h3>Add Your First Icon</h3>
-        <p>Every icon has its own unique Unicode value. You can find the corresponding value in the icon details panel.</p>
+        <p>Every icon has its own unique Unicode value. You can find the corresponding value in the bottom panel.</p>
         <Img src={image} className='image'/>
         <p>Once you have found the one you need, assign it to the <span className='small-code'>content</span> property:</p>
         <Code codeLang='CSS'>{`.icon::before {
@@ -55,9 +55,7 @@ export default function PageClient() {
         <h6>Prepare the Icon Container</h6>
         <p>First, set up the base class. We will use <span className='small-code'>inline-flex</span> to make alignment easier and <span className='small-code'>position: relative</span> to give the icon layers a positioning reference.</p>
         <Code codeLang='CSS'>{`.icon {
-/*Make sure the icon don't fly somewhere else*/
 @indposition: relative;
-/* Align the icon to be center, regardless of element width */
 @inddisplay: inline-flex;
 @indjustify-content: center;
 }`}</Code>
@@ -76,12 +74,12 @@ export default function PageClient() {
                 </div>
             }
         >{`.icon::before {
-@indcontent: '\\e80f'; /* Primary layer ('brush' icon) */
+@indcontent: '\\e085'; /* Primary layer ('brush' icon) */
 @indcolor: blue;
 }
             
 .icon::after {
-@indcontent: '\\e810'; /* Secondary layer ('brush' icon) */
+@indcontent: '\\e086'; /* Secondary layer ('brush' icon) */
 @indposition: absolute;
 @indcolor: red;
 }`}</Code>

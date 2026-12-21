@@ -264,6 +264,21 @@ export default function PageClient() {
             <span>{texts[lang]}</span>
         </li>
     )
+
+    let copiedToClipboard = {
+        en: 'Copied to clipboard',
+        vi: 'Đã sao chép vào bộ nhớ tạm',
+        fr: 'Copié dans le presse-papiers',
+        it: 'Copiato negli appunti',
+        ko: '클립보드에 복사됨',
+        ja: 'クリップボードにコピーされました',
+        de: 'In die Zwischenablage kopiert',
+        nl: 'Gekopieerd naar het klembord',
+        da: 'Kopieret til udklipsholderen',
+        pt: 'Copiado para a área de transferência',
+        es: 'Copiado al portapapeles',
+        ru: 'Скопировано в буфер обмена',
+    }[lang]
     
     function formatKeyword(value, reversed) {
         return value.replaceAll(...(reversed ? [ '+', ' ' ] : [ ' ', '+' ]));
@@ -1009,10 +1024,14 @@ export default function PageClient() {
                         ru: 'Глифы:',
                     }[lang]
                 }</span>
-                <div>
-                    <div name='Primary'>{selectedIcon?.glyphs[0]}</div>
-                    <div name='Secondary'>{selectedIcon?.glyphs[1]}</div>
-                </div>
+                <div>{
+                    selectedIcon?.glyphs.map(
+                        i => <div onClick={() => {
+                            navigator.clipboard.writeText(i);
+                            notify('success', copiedToClipboard);
+                        }}>{i}</div>
+                    )
+                }</div>
             </div>
             <div className={cssStyle.unicodes}>
                 <span>{
@@ -1031,10 +1050,14 @@ export default function PageClient() {
                         ru: 'Юникоды:',
                     }[lang]
                 }</span>
-                <div>
-                    <div name='Primary'>{selectedIcon?.unicodes[0]}</div>
-                    <div name='Secondary'>{selectedIcon?.unicodes[1]}</div>
-                </div>
+                <div>{
+                    selectedIcon?.unicodes.map(
+                        i => <div onClick={() => {
+                            navigator.clipboard.writeText(i);
+                            notify('success', copiedToClipboard);
+                        }}>{i}</div>
+                    )
+                }</div>
             </div>
             <div className={cssStyle.categories}>
                 <span>{

@@ -182,7 +182,8 @@
                 white-space: nowrap;
             }
             & > div {
-                height: 51.25px;
+                height: 49px;
+                border-radius: var(--bdr-rad);
             }
         }
     }
