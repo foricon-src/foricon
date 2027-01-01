@@ -18,7 +18,7 @@ export async function middleware(req) {
     function setHeader(res, lang, pathname) {
         res.headers.set('f-lang', lang);
         res.headers.set('f-pathname', pathname);
-        console.log(res.headers.entries());
+        console.log('Middleware:', ...res.headers.entries());
         return res;
     }
 

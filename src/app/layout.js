@@ -17,7 +17,7 @@ export const metadata = {
 }
 export default function RootLayout({ children }) {
     let lang = headers().get('f-lang');
-    console.log(headers().entries());
+    console.log('Client: ', ...headers().entries());
 
     return (
         <html lang={lang}>
