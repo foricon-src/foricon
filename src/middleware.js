@@ -18,11 +18,15 @@ export async function middleware(req) {
     function setHeader(res, lang, pathname) {
         res.headers.set('f-lang', lang);
         res.headers.set('f-pathname', pathname);
-        console.log('Middleware:', ...res.headers.entries());
         return res;
     }
 
-    if (allowedLanguages.includes(segments[1])) return setHeader(NextResponse.next(), segments[1], segments.slice(2).join('/'));
+    if (allowedLanguages.includes(segments[1])) {
+        let headers = new Headers(req.headers);
+        headers.set('f-lang', segments[1]);
+        headers.set('f-pathname', segments.slice(2).join('/'));
+        return NextResponse.next({ request: { headers }});
+    }
 
     let lang = 'en';
 
