@@ -34,11 +34,11 @@ export default function Header() {
 
     return (
         <header className='outer-corner'>
-            <div>
-                <FLink href='/' name='logo'>
+            <div className='header_left'>
+                <FLink href='/' className='header_left_logo'>
                     <Img src={logo} alt='Foricon logo'/>
                 </FLink>
-                <FLink href='/changelog' name='version'>{webData.verFull}</FLink>
+                <FLink href='/changelog' className='header_left_version'>{webData.verFull}</FLink>
             </div>
             <ul className='header_center'>{
                 [

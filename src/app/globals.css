@@ -2141,7 +2141,7 @@ header {
     grid-template-columns: 260px auto 260px;
     align-items: center;
     
-    > div {
+    > div.header_left {
         grid-area: left;
         display: grid;
         grid-template-columns: 18.84px max-content;
@@ -2149,7 +2149,7 @@ header {
         gap: var(--space-8);
         align-items: center;
         
-        > a.header_logo {
+        > a.header_left_logo {
             padding: 0;
             background: none;
             
@@ -2158,11 +2158,11 @@ header {
                 display: block;
             }
         }
-        > a.header_version {
+        > a.header_left_version {
             padding: 0 var(--space-1);
             background-color: var(--main-color);
             color: var(--dk-main-color);
-            border-radius: var(--xs-bdr-rad);
+            border-radius: var(--s-bdr-rad);
         }
     }
     > ul.header_center {
