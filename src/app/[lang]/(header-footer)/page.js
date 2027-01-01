@@ -12,10 +12,12 @@ import Join from 'Com/join';
 import logo from 'Pub/foricon-f-logo.png';
 import cssStyle from './page.module.css';
 
-export default function Page({ params: { lang } }) {
+export default function Page() {
     let go = useGo();
     let { user } = useContext(UserContext);
     let icons = useContext(IconContext);
+
+    let { lang } = document.documentElement;
 
     let [ icon, setIcon ] = useState('brush');
     let [ style, setStyle ] = useState('');

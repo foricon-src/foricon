@@ -26,8 +26,8 @@ export default function Header() {
     useEffect(() => {
         addEvLis(document, 'click', ({ target }) =>
             ![
-                qSelec('header > ul[name="right"] > :has(f-icon[icon="bars"])'),
-                qSelec('header > ul[name="all"]')
+                qSelec('header > ul.right > :has(f-icon[icon="bars"])'),
+                qSelec('header > ul.all')
             ].some(i => i?.contains(target)) && setOpen(false)
         )
     }, [])
@@ -40,7 +40,7 @@ export default function Header() {
                 </FLink>
                 <FLink href='/changelog' name='version'>{webData.verFull}</FLink>
             </div>
-            <ul name='center'>{
+            <ul className='header_center'>{
                 [
                     {
                         page: '',
@@ -105,7 +105,7 @@ export default function Header() {
                     </li>
                 )
             }</ul>
-            <ul className='btn-list' name='right'>
+            <ul className='btn-list header_right'>
                 <li className={`tooltip bottom${pathname == '/languages' ? ' active' : ''}`} onClick={() => go('languages')}>
                     <f-icon icon='translate' i-s='outline'></f-icon>
                     <span>{
@@ -169,7 +169,7 @@ export default function Header() {
                     </li>
                 }
             </ul>
-            <ul className={`btn-list vertical${open ? ' active' : ''}`} name='all'>
+            <ul className={`btn-list vertical header_all${open ? ' active' : ''}`}>
                 <li>Foricon Plus</li>
                 <li className='line' onClick={() => go()}>{
                     {
@@ -237,7 +237,7 @@ export default function Header() {
                 }</li>
                 <li className='line' onClick={() => go('fotorno')}>Fotorno</li>
                 <li onClick={() => go('hub')}>Hub</li>
-                <li className={`line${isDark ? ' active' : ''}`} name='dark-toggle' onClick={() => setIsDark(!isDark)}>
+                <li className={`line header_all_dark-toggle${isDark ? ' active' : ''}`} onClick={() => setIsDark(!isDark)}>
                     <div/>
                     <span>
                         {

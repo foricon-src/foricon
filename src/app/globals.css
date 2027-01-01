@@ -304,7 +304,7 @@ ul {
                 justify-content: center;
                 padding-left: 0;
                 padding-right: 0;
-                width: 40px;
+                height: 40px;
                 aspect-ratio: 1/1;
                 
                 .small > & {
@@ -1505,8 +1505,8 @@ p {
 }
 span {
     &.small-code, &.key {
-        padding: 2px var(--space-1);
-        border-radius: var(--xs-bdr-rad);
+        padding: 0 var(--space-1);
+        border-radius: var(--s-bdr-rad);
         white-space: nowrap;
     }
     &.small-code {
@@ -2149,7 +2149,7 @@ header {
         gap: var(--space-8);
         align-items: center;
         
-        > a[name='logo'] {
+        > a.header_logo {
             padding: 0;
             background: none;
             
@@ -2158,14 +2158,14 @@ header {
                 display: block;
             }
         }
-        > a[name='version'] {
+        > a.header_version {
             padding: 0 var(--space-1);
             background-color: var(--main-color);
             color: var(--dk-main-color);
             border-radius: var(--xs-bdr-rad);
         }
     }
-    > ul[name='center'] {
+    > ul.header_center {
         grid-area: center;
         display: flex;
         gap: var(--space-2);
@@ -2202,14 +2202,11 @@ header {
             }
         }
     }
-    > ul[name='right'] {
+    > ul.header_right {
         grid-area: right;
         justify-content: flex-end;
         
         > li {
-            padding-top: 0;
-            padding-bottom: 0;
-            align-items: center;
             
             &:active > f-icon[icon='bars'] {
                 scale: .75 1 !important;
@@ -2220,7 +2217,7 @@ header {
             }
         }
     }
-    > ul[name='all'] {
+    > ul.header_all {
         background-color: var(--bg-blur);
         backdrop-filter: var(--bg-blur-px);
         box-shadow: var(--shadow);
@@ -2231,7 +2228,7 @@ header {
         overflow-y: scroll;
         position: absolute;
         right: var(--space-4);
-        top: 50px;
+        top: calc(60px + var(--space-1));
         transition: var(--df-trans), max-height .25s ease-out;
         border: 1px solid var(--gray);
         
@@ -2245,7 +2242,7 @@ header {
             max-height: 25vh;
             transition: var(--df-trans), max-height .25s ease-in;
         }
-        > li[name='dark-toggle'] {
+        > li.header_all_dark-toggle {
             align-items: center;
             
             > div {
