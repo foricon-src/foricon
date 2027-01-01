@@ -205,9 +205,13 @@
                             margin-bottom: 10px;
                         }
                         & > ul > li:has(f-icon:not([icon='empty-set'])) {
-                            font-size: 1.4rem;
-                            padding: 15px 0;
-                            width: 61px;
+                            --scale: 1.4;
+                            --padding: var(--space-3);
+                            --local-ft-sz: calc(var(--ft-sz) * var(--scale));
+
+                            font-size: var(--local-ft-sz);
+                            padding: var(--padding) 0;
+                            height: calc(var(--local-ft-sz) + var(--padding) * 2);
                         }
                         & > code {
                             position: sticky;

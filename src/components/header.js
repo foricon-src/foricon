@@ -26,8 +26,8 @@ export default function Header() {
     useEffect(() => {
         addEvLis(document, 'click', ({ target }) =>
             ![
-                qSelec('header > ul.right > :has(f-icon[icon="bars"])'),
-                qSelec('header > ul.all')
+                qSelec('header > ul.header_right > :has(f-icon[icon="bars"])'),
+                qSelec('header > ul.header_all')
             ].some(i => i?.contains(target)) && setOpen(false)
         )
     }, [])
