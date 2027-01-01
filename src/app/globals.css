@@ -1727,6 +1727,7 @@ f-code-preview, f-code {
     border: 1px solid var(--dk-gray);
     display: block;
     margin: var(--space-6) 0;
+    background-color: var(--bg-color);
     
     &:has(+ f-code) {
         margin-bottom: 0;

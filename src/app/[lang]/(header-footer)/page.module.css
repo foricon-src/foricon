@@ -207,14 +207,14 @@
                         & > ul > li:has(f-icon:not([icon='empty-set'])) {
                             --scale: 1.4;
                             --padding: var(--space-3);
-                            --local-ft-sz: calc(1rem * var(--scale));
+                            --local-ln-hgt: calc(var(--df-ln-hgt) * var(--scale));
 
-                            font-size: var(--local-ft-sz);
+                            font-size: calc(1rem * var(--scale));
                             padding: var(--padding) 0;
-                            height: calc(var(--local-ft-sz) + var(--padding) * 2);
+                            height: calc(var(--local-ln-hgt) + var(--padding) * 2);
 
                             & > f-icon {
-                                line-height: calc(var(--df-ln-hgt) * var(--scale));
+                                line-height: var(--local-ln-hgt);
                             }
                         }
                         & > f-code {
