@@ -308,7 +308,7 @@ ul {
                 aspect-ratio: 1/1;
                 
                 .small > & {
-                    width: 30.95px;
+                    height: 30.95px;
                 }
                 > span {
                     position: absolute;

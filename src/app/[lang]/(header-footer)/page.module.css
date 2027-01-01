@@ -212,8 +212,12 @@
                             font-size: var(--local-ft-sz);
                             padding: var(--padding) 0;
                             height: calc(var(--local-ft-sz) + var(--padding) * 2);
+
+                            & > f-icon {
+                                line-height: calc(var(--df-ln-hgt) * var(--scale));
+                            }
                         }
-                        & > code {
+                        & > f-code {
                             position: sticky;
                             bottom: var(--space-4);
                             margin-bottom: 0;
