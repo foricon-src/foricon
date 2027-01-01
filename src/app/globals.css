@@ -295,7 +295,7 @@ ul {
                 color: var(--title-color);
                 background-color: var(--lt-gray);
                 
-                :not(.line-active) > &:not([name='dark-toggle']).active {
+                :not(.line-active) > &:not(.header_right_dark-toggle).active {
                     color: var(--main-color);
                     background-color: var(--gray);
                 }
@@ -394,7 +394,7 @@ ul {
                     opacity: .5;
                 }
             }
-            &:not([name='dark-toggle']).active {
+            &:not(.header_right_dark-toggle).active {
                 .line-active > & {
                     color: var(--title-color);
                 }
@@ -402,7 +402,7 @@ ul {
                     color: var(--dk-main-color);
                     background-color: var(--main-color);
                     
-                    &:not([name='dark-toggle']):active {
+                    &:not(.header_right_dark-toggle):active {
                         background-color: var(--dk-gray);
                     }
                 }

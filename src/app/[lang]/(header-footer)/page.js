@@ -4,7 +4,7 @@ import { useContext, useMemo, useState } from 'react';
 import FLink from 'Com/link';
 import { UserContext } from 'Com/user';
 import { IconContext } from 'Com/icons';
-import Code from 'Com/code';
+import Code from 'Com/f-code';
 import Search from 'Com/search';
 import Img from 'Com/img';
 import useGo from 'Com/go';

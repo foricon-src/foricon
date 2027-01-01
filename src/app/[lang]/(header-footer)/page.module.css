@@ -196,7 +196,7 @@
                 
                 & > div {
                     &:first-child {
-                        padding: var(--space-7) 0;
+                        padding-top: var(--space-6);
                         
                         & > :first-child {
                             margin-top: 0;
@@ -207,7 +207,7 @@
                         & > ul > li:has(f-icon:not([icon='empty-set'])) {
                             --scale: 1.4;
                             --padding: var(--space-3);
-                            --local-ft-sz: calc(var(--ft-sz) * var(--scale));
+                            --local-ft-sz: calc(1rem * var(--scale));
 
                             font-size: var(--local-ft-sz);
                             padding: var(--padding) 0;
@@ -227,7 +227,7 @@
                         font-size: 8rem;
                         color: var(--title-color);
                         position: sticky;
-                        max-height: calc(100vh - 60px);
+                        max-height: calc(100vh - 60px - var(--space-2));
                         top: 60px;
                         background-color: var(--dk-bg-color);
                     }
